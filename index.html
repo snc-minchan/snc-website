@@ -303,6 +303,15 @@
       cursor: default;
     }
     .product-card:hover { background: rgba(13,59,110,0.5); }
+    .product-img {
+      width: 100%; height: 200px;
+      object-fit: cover;
+      border-radius: 2px;
+      margin-bottom: 1.4rem;
+      filter: grayscale(20%);
+      transition: filter 0.3s;
+    }
+    .product-card:hover .product-img { filter: grayscale(0%); }
     .product-icon {
       width: 40px; height: 40px;
       border: 1px solid var(--border);
@@ -575,40 +584,40 @@
     </div>
     <div class="products-grid">
       <div class="product-card">
-        <div class="product-icon">⊙</div>
+        <img class="product-img" src="images/wheel-speed-sensor1.png" alt="Wheel Speed Sensor" />
         <div class="product-name">Wheel Speed Sensor</div>
         <p class="product-desc">Magnetic sensor installed on vehicle wheels. Detects rotation via metal gear or magnetic encoder — enabling ABS, TCS, and ESC safety systems.</p>
         <span class="product-tag">Active · Passive</span>
       </div>
       <div class="product-card">
-        <div class="product-icon">⟲</div>
+        <img class="product-img" src="images/wheel-speed-sensor2.png" alt="Wheel Speed Sensor 2" />
+        <div class="product-name">Wheel Speed Sensor</div>
+        <p class="product-desc">Active type wheel speed sensor for KG Mobility vehicles — probe type design for Tivoli, Korando, and Rexton platforms.</p>
+        <span class="product-tag">Active · Probe Type</span>
+      </div>
+      <div class="product-card">
+        <img class="product-img" src="images/crankshaft-sensor1.png" alt="Crankshaft Position Sensor" />
         <div class="product-name">Crankshaft Position Sensor</div>
         <p class="product-desc">Detects crankshaft rotation and converts position data to electrical signals for the ECU — enabling precise fuel injection and engine control.</p>
         <span class="product-tag">Active · Magnetic</span>
       </div>
       <div class="product-card">
-        <div class="product-icon">◎</div>
+        <img class="product-img" src="images/crankshaft-sensor2.png" alt="Crankshaft Position Sensor 2" />
+        <div class="product-name">Crankshaft Position Sensor</div>
+        <p class="product-desc">Continental/KIA Active Crankshaft Position Sensor — high-precision magnetic sensing for engine management systems.</p>
+        <span class="product-tag">OEM · Continental · KIA</span>
+      </div>
+      <div class="product-card">
+        <img class="product-img" src="images/proximity-sensor1.png" alt="Inductive Proximity Sensor" />
         <div class="product-name">Inductive Proximity Sensor</div>
         <p class="product-desc">Detects ferrous metal targets via eddy current principle. KC/CE certified. Applied in production lines, defense systems, and specialty vehicles.</p>
         <span class="product-tag">KC · CE Certified</span>
       </div>
       <div class="product-card">
-        <div class="product-icon">⇤</div>
-        <div class="product-name">EPB Force Sensor</div>
-        <p class="product-desc">Electrical Parking Brake force sensor measuring braking force variation through magnetic field — critical for safe parking brake actuation.</p>
-        <span class="product-tag">Magnetic Force</span>
-      </div>
-      <div class="product-card">
-        <div class="product-icon">◉</div>
+        <img class="product-img" src="images/proximity-sensor2.png" alt="Proximity Sensor 2" />
         <div class="product-name">Brakelight Sensor</div>
         <p class="product-desc">Proximity-based stoplamp switch for electric vehicles — reliable, contact-free detection for next-generation EV braking systems.</p>
         <span class="product-tag">EV · Next-Gen</span>
-      </div>
-      <div class="product-card">
-        <div class="product-icon">⬡</div>
-        <div class="product-name">Custom Development</div>
-        <p class="product-desc">Beyond automotive — SNC engineers design and develop sensors for industrial automation, heavy equipment, and medical device applications.</p>
-        <span class="product-tag">Multi-Industry</span>
       </div>
     </div>
   </section>
